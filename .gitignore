@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+face_recognition_env/
+insight_env/
+.env
+.venv
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project Specific
+uploads/
+alert_images/
+incident_videos/
+test_videos/
+data/
+Installer/
+*.db
+*.sqlite3
+compass-connections.json
+audit_sessions.json
+check_gpu_config.py
+test_streaming_performance*.py
+
+# Models (too large for git)
+*.onnx
+models/*.onnx
+models/*.pt
+.insightface/
+
+# Sensitive Keys and Licenses
+*.pem
+*.lic
+license_server.config
+
+# Logs
+*.log
+logs/
+fire_alerts.log
+incident_recorder.log
+
+# Ignore all existing markdown/text documentation to clean up
+*.md
+*.txt
+!requirements.txt
+!README.md
+
+video_ip/
+
+output/
